@@ -1,0 +1,165 @@
+{
+ "id": "budgets",
+ "mission": "האגף מתכנן את התקציב של יחידות משרד המשפטים ובודק שהכסף מנוצל לפי היעדים. הוא גם מחפש דרכים לחסוך.",
+ "law": "חוק יסודות התקציב וחוק התקציב השנתי",
+ "services": [
+  {
+   "name": "תקציב המשרד, פתוח לכולם",
+   "text": "ספר התקציב מראה כמה כסף מקבלת כל תוכנית במשרד.",
+   "src": "budget2026"
+  },
+  {
+   "name": "תמיכה בבתי דין לממונות",
+   "text": "ועדה דנה פעם בשנה בתמיכה כספית בבתי דין פרטיים שדנים בענייני ממון לפי המשפט העברי.",
+   "src": "moj2023"
+  },
+  {
+   "name": "בקרה על ניצול התקציב",
+   "text": "האגף עוקב אחרי ההוצאות של היחידות ומשווה אותן ליעדים של הנהלת המשרד.",
+   "src": "moj2025"
+  },
+  {
+   "name": "התייעלות וחיסכון",
+   "text": "ועדת התייעלות מתכנסת פעם ברבעון ובוחנת איך לחסוך.",
+   "src": "moj2023"
+  }
+ ],
+ "figures": [
+  {
+   "label": "תקציב המשרד הראשי, ביצוע בפועל",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 2869435,
+   "unit": "אלפי ₪",
+   "year": "2024",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "2,869,435"
+  },
+  {
+   "label": "תקציב המשרד הראשי, לפי חוק התקציב",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 2947600,
+   "unit": "אלפי ₪",
+   "year": "2025",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "2,947,600"
+  },
+  {
+   "label": "תקציב המשרד הראשי, לפי הצעת התקציב",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 3002761,
+   "unit": "אלפי ₪",
+   "year": "2026",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "3,002,761"
+  },
+  {
+   "label": "כל סעיף 08, ביצוע בפועל",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 5887705,
+   "unit": "אלפי ₪",
+   "year": "2024",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "5,887,705"
+  },
+  {
+   "label": "כל סעיף 08, לפי חוק התקציב",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 6072345,
+   "unit": "אלפי ₪",
+   "year": "2025",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "6,072,345"
+  },
+  {
+   "label": "כל סעיף 08, לפי הצעת התקציב",
+   "service": "תקציב המשרד, פתוח לכולם",
+   "metric": "money",
+   "value": 6284426,
+   "unit": "אלפי ₪",
+   "year": "2026",
+   "src": "budget2026",
+   "page": 5,
+   "quote": "6,284,426"
+  },
+  {
+   "label": "תמיכה בבתי דין לממונות",
+   "service": "תמיכה בבתי דין לממונות",
+   "metric": "money",
+   "value": 1.7,
+   "unit": "מיליון ₪",
+   "year": "2024",
+   "src": "moj2025",
+   "page": 123,
+   "quote": "1.7 - חולקו כ2024  משרד המשפטים פרסם מבחן תמיכה בבתי דין לממונות הדנים על פי המשפטי העברי. בשנת2024 בשנת . לעשרה בתי דין₪ מיליון"
+  },
+  {
+   "label": "ביצוע תקציב המזומנים (בערך)",
+   "service": "בקרה על ניצול התקציב",
+   "metric": "percent",
+   "value": 79,
+   "unit": "%",
+   "year": "2022",
+   "src": "moj2022",
+   "page": 51,
+   "quote": ".79%-ביצוע תקציב מזומנים בשיעור של כ"
+  }
+ ],
+ "changes": [
+  {
+   "when": "2026-01",
+   "text": "פורסמה הצעת התקציב של משרד המשפטים לשנת 2026. היא כוללת תוספת של כ-100 מיליון ₪ לדיגיטציה של שירותים ושיטות עבודה במשרד ובהנהלת בתי המשפט.",
+   "src": "budget2026"
+  }
+ ],
+ "links": [
+  {
+   "label": "הצעת תקציב משרד המשפטים לשנת 2026",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ministry-of-justice-proposal-2026/he/state-budget_2026_Files_ministry-of-justice-proposal-2026.pdf"
+  },
+  {
+   "label": "תקציב משרד המשפטים באתר מפתח התקציב",
+   "url": "https://next.obudget.org/i/budget/0008/2026"
+  },
+  {
+   "label": "הדין וחשבון השנתי של משרד המשפטים לשנת 2025",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf"
+  }
+ ],
+ "sources": {
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "moj2023": {
+   "title": "דין וחשבון שנתי 2023",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2023-report/he/2023%20Hoveret%20Misrad%20Mishpatim_09.pdf",
+   "year": "2023"
+  },
+  "moj2022": {
+   "title": "דין וחשבון שנתי 2022",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2022-report/he/report-2022.pdf",
+   "year": "2022"
+  },
+  "budget2026": {
+   "title": "הצעת תקציב משרד המשפטים לשנת 2026",
+   "publisher": "משרד האוצר",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ministry-of-justice-proposal-2026/he/state-budget_2026_Files_ministry-of-justice-proposal-2026.pdf",
+   "year": "2026"
+  }
+ },
+ "notes": "סכומי התקציב הם ברוטו, באלפי ₪, והם של המשרד ולא של האגף. ביצוע, חוק והצעה הם שלושה סוגי נתון שונים ולכן יש לכל אחד שם נפרד; אין להציג אותם כמגמה. סעיף 08 כולל גם את בתי המשפט ואת רשות האכיפה והגבייה. נתוני 2026 הם מהצעת התקציב. בדוח 2023 סכום התמיכה בבתי דין לממונות מודפס כ-5.2 מיליון ₪, אבל באותה פסקה ספרות של מספרים אחרים מודפסות הפוך (למשל 3202 במקום 2023). ייתכן שהכוונה ל-2.5, ולכן הנתון לא נכלל."
+}

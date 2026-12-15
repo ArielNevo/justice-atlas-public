@@ -1,0 +1,127 @@
+{
+ "id": "social-division",
+ "mission": "החטיבה החברתית מקדמת פתרונות לקבוצות שזקוקות להגנה מיוחדת. היא מתאמת בין משרדי הממשלה בנושאי סחר בבני אדם, זכויות ילדים ונוער והחברה הערבית.",
+ "law": "החלטות ממשלה, ובהן 63 (2006) ו-1862 (2022) בנושא סחר בבני אדם, ו-549 (2021) בנושא החברה הערבית",
+ "services": [
+  {
+   "name": "הכרה בקורבנות סחר בבני אדם",
+   "text": "היחידה לתיאום המאבק בסחר מחליטה אם להכיר באדם כקורבן סחר, וההכרה פותחת דרך להגנה ולסיוע.",
+   "src": "moj2025"
+  },
+  {
+   "name": "מאבק בסחר בבני אדם ובזנות",
+   "text": "היחידה מתאמת בין המשרדים, מקדמת הסברה ומארגנת הכשרות.",
+   "src": "moj2025"
+  },
+  {
+   "name": "זכויות ילדים ונוער",
+   "text": "היחידה מתאמת בין המשרדים ומשתפת בני נוער בקבלת החלטות.",
+   "src": "moj2025"
+  },
+  {
+   "name": "פעילות בחברה הערבית",
+   "text": "היחידה עוקבת אחרי תוכניות המשרד בחברה הערבית ומשמשת כתובת לפניות בנושא.",
+   "src": "moj2025"
+  }
+ ],
+ "figures": [
+  {
+   "label": "קורבנות סחר בבני אדם שהוכרו רשמית",
+   "service": "הכרה בקורבנות סחר בבני אדם",
+   "metric": "other",
+   "value": 100,
+   "unit": "",
+   "year": "2023",
+   "src": "tip2025",
+   "page": null,
+   "quote": "government officially recognized 115 victims, a slight increase from 100 victims recognized in the previous reporting period. Of the 115 recognized victims,"
+  },
+  {
+   "label": "קורבנות סחר בבני אדם שהוכרו רשמית",
+   "service": "הכרה בקורבנות סחר בבני אדם",
+   "metric": "other",
+   "value": 115,
+   "unit": "",
+   "year": "2024",
+   "src": "tip2025",
+   "page": null,
+   "quote": "period. Of the 135 referrals, the government officially recognized 115 victims, a slight increase from 100 victims recognized in the previous"
+  },
+  {
+   "label": "קורבנות סחר בבני אדם שהוכרו רשמית",
+   "service": "הכרה בקורבנות סחר בבני אדם",
+   "metric": "other",
+   "value": 90,
+   "unit": "",
+   "year": "2025",
+   "src": "jpost_tip",
+   "page": null,
+   "quote": "criminally accountable. The report said the government officially recognized 90 trafficking victims in 2025, down from 115 the previous year. It"
+  }
+ ],
+ "changes": [
+  {
+   "when": "2024",
+   "text": "הסמכות להכיר בקורבנות סחר עברה ליחידת התיאום במשרד המשפטים.",
+   "src": "moj2025"
+  },
+  {
+   "when": "2025",
+   "text": "תוכנית ניסיון לליווי קטינים עצורים ואסירים הפכה לתוכנית קבועה בהובלת שירות בתי הסוהר.",
+   "src": "moj2025"
+  },
+  {
+   "when": "2026-07",
+   "text": "מבקר המדינה פרסם דוח מיוחד על זנות וסחר בבני אדם, על האכיפה ועל ההגנה על הקורבנות.",
+   "src": "mevaker2026"
+  },
+  {
+   "when": "2026-10",
+   "text": "מחלקת המדינה של ארצות הברית החזירה את ישראל לדירוג הראשון במאבק בסחר בבני אדם.",
+   "src": "srugim_tip"
+  }
+ ],
+ "links": [
+  {
+   "label": "בקשה להכרה כקורבן סחר בבני אדם",
+   "url": "https://www.gov.il/he/service/victim-of-human-trafficking-recognition-application"
+  },
+  {
+   "label": "סחר בבני אדם: סיוע משפטי",
+   "url": "https://www.gov.il/he/pages/human_trafficking"
+  }
+ ],
+ "sources": {
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025 של משרד המשפטים",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "tip2025": {
+   "title": "2025 Trafficking in Persons Report: Israel",
+   "publisher": "מחלקת המדינה של ארצות הברית (דרך ecoi.net)",
+   "url": "https://www.ecoi.net/en/document/2130624.html",
+   "year": "2025"
+  },
+  "jpost_tip": {
+   "title": "ישראל עלתה לדרג 1 בדוח הסחר בבני אדם 2026 (כתבה)",
+   "publisher": "Jerusalem Post",
+   "url": "https://jpost.com/israel-news/article-911106",
+   "year": "2026"
+  },
+  "mevaker2026": {
+   "title": "תופעות הזנות והסחר בבני אדם למטרות זנות – דוח מיוחד",
+   "publisher": "מבקר המדינה",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Prostitution-and-Human-Trafficking/2026-Prostitution-and-Human-Trafficking.pdf",
+   "year": "2026"
+  },
+  "srugim_tip": {
+   "title": "הדוח האמריקני קובע: ישראל בדירוג הראשון (כתבה, 8.10.2026)",
+   "publisher": "סרוגים",
+   "url": "https://www.srugim.co.il/101013003-הדוח-האמריקני-קובע-ישראל-בדירוג-הראשון",
+   "year": "2026"
+  }
+ },
+ "notes": "בדוחות השנתיים של המשרד אין כמעט נתונים על החטיבה. מספרי הקורבנות מבוססים על דיווחי הממשלה למחלקת המדינה האמריקנית. שם התקופה היא מאפריל עד מרץ, ולכן 2023, 2024 ו-2025 הן שנת ההתחלה של כל תקופה. נתון 2025 נלקח מכתבה ולא מהדוח עצמו. מקורות אחרים מציגים מספרים אחרים: מבקר המדינה כתב 163 קורבנות בשנים 2022–2024, ו-ynet כתב 171 בשנתיים עד מרץ 2024. בגלל הסתירה כדאי לבדוק את המספרים מול היחידה לפני פרסום. לא נמצאו נתונים על זכויות ילדים ועל החברה הערבית."
+}

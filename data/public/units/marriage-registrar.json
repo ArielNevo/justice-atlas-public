@@ -1,0 +1,123 @@
+{
+ "id": "marriage-registrar",
+ "mission": "היחידה רושמת זוגות חסרי דת בברית זוגיות ומאשרת המרת דת שאינה גיור. היא גם מקשרת בין העדות הדתיות לבין משרדי הממשלה.",
+ "law": "חוק ברית הזוגיות לחסרי דת, התש\"ע-2010",
+ "services": [
+  {
+   "name": "רישום ברית זוגיות",
+   "text": "שני בני זוג שרשומים כחסרי דת יכולים להירשם כזוג ולקבל מעמד רשמי.",
+   "src": "moj2025"
+  },
+  {
+   "name": "אישור על רישום זוגיות",
+   "text": "אפשר לקבל אישור שרשומים, או שלא רשומים, במרשם ברית הזוגיות.",
+   "src": "moj2025"
+  },
+  {
+   "name": "אישור המרת דת",
+   "text": "היחידה נותנת תוקף אזרחי לתעודת המרת דת שאינה גיור, וגם לחזרה ליהדות.",
+   "src": "moj2025"
+  },
+  {
+   "name": "רישום השתייכות לעדה נוצרית",
+   "text": "אפשר לבקש להירשם כשייכים לעדה נוצרית לפי תעודת טבילה.",
+   "src": "moj2025"
+  },
+  {
+   "name": "ייעוץ לרשויות על עדות דתיות",
+   "text": "היחידה מייעצת לגופי ממשלה בענייני קרקעות של כנסיות ובתי דין כנסייתיים.",
+   "src": "moj2025"
+  }
+ ],
+ "figures": [
+  {
+   "label": "זוגות שנרשמו בברית זוגיות",
+   "service": "רישום ברית זוגיות",
+   "metric": "other",
+   "value": 1,
+   "unit": "",
+   "year": "2016",
+   "src": "foi_couples",
+   "page": 1,
+   "quote": "2016 1 2 2017 6 1 2018 1 4"
+  },
+  {
+   "label": "זוגות שנרשמו בברית זוגיות",
+   "service": "רישום ברית זוגיות",
+   "metric": "other",
+   "value": 6,
+   "unit": "",
+   "year": "2017",
+   "src": "foi_couples",
+   "page": 1,
+   "quote": "2017 6 1 2018 1 4"
+  },
+  {
+   "label": "זוגות שנרשמו בברית זוגיות",
+   "service": "רישום ברית זוגיות",
+   "metric": "other",
+   "value": 1,
+   "unit": "",
+   "year": "2018",
+   "src": "foi_couples",
+   "page": 1,
+   "quote": "2018 1 4 2019 4 2"
+  },
+  {
+   "label": "זוגות שנרשמו בחלק מהשנה, עד מועד התשובה",
+   "service": "רישום ברית זוגיות",
+   "metric": "other",
+   "value": 4,
+   "unit": "",
+   "year": "2019",
+   "src": "foi_couples",
+   "page": 1,
+   "quote": "2019 4 2"
+  },
+  {
+   "label": "כל הזוגות שנרשמו מ-2011 עד מועד התשובה",
+   "service": "רישום ברית זוגיות",
+   "metric": "other",
+   "value": 132,
+   "unit": "",
+   "year": "2019",
+   "src": "foi_couples",
+   "page": 1,
+   "quote": "ס ה\"כ 132 20"
+  }
+ ],
+ "changes": [],
+ "links": [
+  {
+   "label": "רישום בברית זוגיות",
+   "url": "https://www.gov.il/he/service/registration_in_the_conjugality_registrar"
+  },
+  {
+   "label": "אישור המרת דת",
+   "url": "https://www.gov.il/he/service/religious_conversion_confirmation"
+  },
+  {
+   "label": "אישור רישום במרשם הזוגיות",
+   "url": "https://www.gov.il/he/service/conjugality_registrar_certificate"
+  },
+  {
+   "label": "רישום השתייכות לעדה נוצרית",
+   "url": "https://www.gov.il/he/service/registration-christian-religious-denomination-population-registry"
+  }
+ ],
+ "sources": {
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025 לפי חוק חופש המידע",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "foi_couples": {
+   "title": "תשובה לבקשת חופש מידע 2015-19-0507: ברית הזוגיות",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/answer-freedom-information-241/he/%D7%AA%D7%A9%D7%95%D7%91%D7%94%202015-19-0507%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf",
+   "year": "2019"
+  }
+ },
+ "notes": "הנתונים ישנים. המקור האחרון שנמצא הוא תשובה לבקשת חופש מידע מ-25.11.2019. בטבלה שם העמודה הראשונה היא זוגות שנרשמו והשנייה זוגות שנמחקו. לא נמצאו נתונים משנת 2020 והלאה, ולא נמצא מספר אישורי המרת הדת. לא נמצא שינוי מיוחד בשנים 2024-2026."
+}

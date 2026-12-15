@@ -1,0 +1,213 @@
+{
+ "id": "druze-courts",
+ "mission": "בתי הדין דנים בענייני משפחה, ירושה והקדשים של הדרוזים בישראל. הם גם נותנים היתר להתחתן.",
+ "law": "חוק בתי הדין הדתיים הדרוזיים, התשכ\"ג-1962",
+ "services": [
+  {
+   "name": "היתר נישואין",
+   "text": "בני זוג דרוזים מבקשים מבית הדין היתר להתחתן, וזה אפשרי גם באינטרנט.",
+   "src": "druze2024"
+  },
+  {
+   "name": "גירושין",
+   "text": "בית הדין דן בתביעות גירושין, בפיצויי גירושין ובשלום בית.",
+   "src": "moj2025"
+  },
+  {
+   "name": "ירושה וצוואות",
+   "text": "בית הדין רושם צוואות, מאשר אותן ונותן צווי ירושה.",
+   "src": "moj2025"
+  },
+  {
+   "name": "מזונות",
+   "text": "בית הדין קובע כמה כסף ישולם לבן משפחה שזכאי לו.",
+   "src": "moj2025"
+  },
+  {
+   "name": "החזקת ילדים ואפוטרופסות",
+   "text": "בית הדין מחליט מי יגדל את הילדים וממנה אפוטרופוס למי שצריך.",
+   "src": "moj2025"
+  },
+  {
+   "name": "הקדשים",
+   "text": "בית הדין מטפל בהקדשים של העדה וממנה להם אחראים.",
+   "src": "moj2025"
+  }
+ ],
+ "figures": [
+  {
+   "label": "תיקים שנפתחו, בלי היתרי נישואין",
+   "service": null,
+   "metric": "opened",
+   "value": 1908,
+   "unit": "",
+   "year": "2022",
+   "src": "druze2024",
+   "page": 18,
+   "quote": "סה\"כ Total 1908 1871 1806"
+  },
+  {
+   "label": "תיקים שנפתחו, בלי היתרי נישואין",
+   "service": null,
+   "metric": "opened",
+   "value": 1871,
+   "unit": "",
+   "year": "2023",
+   "src": "druze2024",
+   "page": 18,
+   "quote": "סה\"כ Total 1908 1871 1806"
+  },
+  {
+   "label": "תיקים שנפתחו, בלי היתרי נישואין",
+   "service": null,
+   "metric": "opened",
+   "value": 1806,
+   "unit": "",
+   "year": "2024",
+   "src": "druze2024",
+   "page": 18,
+   "quote": "סה\"כ Total 1908 1871 1806"
+  },
+  {
+   "label": "היתרי נישואין",
+   "service": "היתר נישואין",
+   "metric": "other",
+   "value": 946,
+   "unit": "",
+   "year": "2022",
+   "src": "druze2024",
+   "page": 27,
+   "quote": "2022 946 183 19.3%"
+  },
+  {
+   "label": "היתרי נישואין",
+   "service": "היתר נישואין",
+   "metric": "other",
+   "value": 943,
+   "unit": "",
+   "year": "2023",
+   "src": "druze2024",
+   "page": 27,
+   "quote": "2023 943 172 18.2%"
+  },
+  {
+   "label": "היתרי נישואין",
+   "service": "היתר נישואין",
+   "metric": "other",
+   "value": 948,
+   "unit": "",
+   "year": "2024",
+   "src": "druze2024",
+   "page": 27,
+   "quote": "2024 948 186 19.6%"
+  },
+  {
+   "label": "תעודות גירושין שהונפקו",
+   "service": "גירושין",
+   "metric": "other",
+   "value": 183,
+   "unit": "",
+   "year": "2022",
+   "src": "druze2024",
+   "page": 25,
+   "quote": "183 172 186 541"
+  },
+  {
+   "label": "תעודות גירושין שהונפקו",
+   "service": "גירושין",
+   "metric": "other",
+   "value": 172,
+   "unit": "",
+   "year": "2023",
+   "src": "druze2024",
+   "page": 25,
+   "quote": "183 172 186 541"
+  },
+  {
+   "label": "תעודות גירושין שהונפקו",
+   "service": "גירושין",
+   "metric": "other",
+   "value": 186,
+   "unit": "",
+   "year": "2024",
+   "src": "druze2024",
+   "page": 25,
+   "quote": "183 172 186 541"
+  },
+  {
+   "label": "היתרי נישואין שהוגשו באינטרנט",
+   "service": "היתר נישואין",
+   "metric": "percent",
+   "value": 38,
+   "unit": "%",
+   "year": "2023",
+   "src": "druze2024",
+   "page": 22,
+   "quote": "2023 588 62% 355 38%"
+  },
+  {
+   "label": "היתרי נישואין שהוגשו באינטרנט",
+   "service": "היתר נישואין",
+   "metric": "percent",
+   "value": 66,
+   "unit": "%",
+   "year": "2024",
+   "src": "druze2024",
+   "page": 22,
+   "quote": "2024 323 34% 625 66%"
+  },
+  {
+   "label": "תיקים שנסגרו",
+   "service": null,
+   "metric": "closed",
+   "value": 1635,
+   "unit": "",
+   "year": "2024",
+   "src": "druze2024",
+   "page": 24,
+   "quote": "תיקים נסגרו)1635( 90.7% שיעור סגירה גבוה"
+  }
+ ],
+ "changes": [
+  {
+   "when": "2024",
+   "text": "רוב היתרי הנישואין הוגשו כבר באינטרנט ולא בנייר.",
+   "src": "druze2024"
+  }
+ ],
+ "links": [
+  {
+   "label": "בקשה להיתר נישואין",
+   "url": "https://www.gov.il/he/service/a_marriage_permit_for_the_druze_community"
+  },
+  {
+   "label": "בקשת גירושין בבית הדין הדרוזי",
+   "url": "https://www.gov.il/he/service/divorce-request-druz-court"
+  },
+  {
+   "label": "הסיכום השנתי 2024",
+   "url": "https://www.gov.il/BlobFolder/reports/report-2024-druze/ar/report-2024.pdf"
+  }
+ ],
+ "sources": {
+  "druze2024": {
+   "title": "סיכום שנתי 2024 של בתי הדין הדתיים הדרוזיים",
+   "publisher": "הנהלת בתי הדין הדתיים הדרוזיים",
+   "url": "https://www.gov.il/BlobFolder/reports/report-2024-druze/ar/report-2024.pdf",
+   "year": "2024"
+  },
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025 לפי חוק חופש המידע",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "druze_deck": {
+   "title": "מצגת נתונים ותוכנית עבודה של בתי הדין הדרוזיים",
+   "publisher": "הנהלת בתי הדין הדתיים הדרוזיים",
+   "url": "https://www.gov.il/BlobFolder/reports/data-and-statistics/he/druze-work-plan_2024.pdf",
+   "year": "2024"
+  }
+ },
+ "notes": "יש אי התאמה בין המקורות. בסיכום השנתי עצמו מופיעים 1,806 תיקים שנפתחו ב-2024 בעמוד 18, ו-1,803 בעמוד 24. במצגת של בתי הדין כתוב 1,548 תיקים שנסגרו, ולא 1,635. כאן הובא הסיכום השנתי. דוח לשנת 2025 לא נמצא."
+}

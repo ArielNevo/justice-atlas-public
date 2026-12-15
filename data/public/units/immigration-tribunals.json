@@ -1,0 +1,198 @@
+{
+ "id": "immigration-tribunals",
+ "mission": "בתי הדין בודקים אם החלטות של רשות האוכלוסין וההגירה על זרים ניתנו כדין. הם גם בודקים החזקה של אנשים במשמורת לפני שהם עוזבים את הארץ.",
+ "law": "חוק הכניסה לישראל, התשי\"ב-1952",
+ "services": [
+  {
+   "name": "ערר על החלטה של רשות האוכלוסין",
+   "text": "מי שקיבל החלטה על כניסה, שהייה או מעמד בישראל יכול להגיש עליה ערר.",
+   "src": "moj2025"
+  },
+  {
+   "name": "עררים של בני זוג זרים",
+   "text": "בית הדין דן בעררים על בקשות למעמד של בני זוג של ישראלים, נשואים או ידועים בציבור.",
+   "src": "foi_visas"
+  },
+  {
+   "name": "ביקורת על החזקה במשמורת",
+   "text": "בית הדין לביקורת משמורת בודק אם מוצדק להמשיך להחזיק אדם במשמורת.",
+   "src": "moj2025"
+  }
+ ],
+ "figures": [
+  {
+   "label": "עררים שנפתחו",
+   "service": "ערר על החלטה של רשות האוכלוסין",
+   "metric": "opened",
+   "value": 3731,
+   "unit": "",
+   "year": "2022",
+   "src": "hamakom",
+   "page": null,
+   "quote": "על פי הדוח בשנת 2022 נפתחו 3,731 תיקי ערר"
+  },
+  {
+   "label": "עררים שנפתחו",
+   "service": "ערר על החלטה של רשות האוכלוסין",
+   "metric": "opened",
+   "value": 3051,
+   "unit": "",
+   "year": "2023",
+   "src": "hamakom",
+   "page": null,
+   "quote": "ב-2023 נפתחו 3,051 תיקים"
+  },
+  {
+   "label": "עררים שנפתחו",
+   "service": "ערר על החלטה של רשות האוכלוסין",
+   "metric": "opened",
+   "value": 2943,
+   "unit": "",
+   "year": "2024",
+   "src": "hamakom",
+   "page": null,
+   "quote": "וב-2024 נפתחו 2,943 תיקים"
+  },
+  {
+   "label": "זמן טיפול ממוצע בערר",
+   "service": "ערר על החלטה של רשות האוכלוסין",
+   "metric": "other",
+   "value": 14.5,
+   "unit": "חודשים",
+   "year": "2024",
+   "src": "hamakom",
+   "page": null,
+   "quote": "למשך זמן טיפול של 14.5 חודשים בממוצע"
+  },
+  {
+   "label": "עררים של בני זוג נשואים",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 239,
+   "unit": "",
+   "year": "2022",
+   "src": "foi_visas",
+   "page": 1,
+   "quote": "2022 80 34 122 3 239"
+  },
+  {
+   "label": "עררים של בני זוג נשואים",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 238,
+   "unit": "",
+   "year": "2023",
+   "src": "foi_visas",
+   "page": 1,
+   "quote": "2023 80 38 117 3 238"
+  },
+  {
+   "label": "עררים של בני זוג נשואים",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 342,
+   "unit": "",
+   "year": "2024",
+   "src": "foi_visas",
+   "page": 2,
+   "quote": "2024 78 53 178 33 342"
+  },
+  {
+   "label": "עררים של ידועים בציבור",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 217,
+   "unit": "",
+   "year": "2022",
+   "src": "foi_visas",
+   "page": 2,
+   "quote": "2022 90 34 92 1 217"
+  },
+  {
+   "label": "עררים של ידועים בציבור",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 185,
+   "unit": "",
+   "year": "2023",
+   "src": "foi_visas",
+   "page": 2,
+   "quote": "2023 57 27 95 6 185"
+  },
+  {
+   "label": "עררים של ידועים בציבור",
+   "service": "עררים של בני זוג זרים",
+   "metric": "opened",
+   "value": 154,
+   "unit": "",
+   "year": "2024",
+   "src": "foi_visas",
+   "page": 2,
+   "quote": "2024 52 21 63 18 154"
+  },
+  {
+   "label": "דיונים בבית הדין לביקורת משמורת",
+   "service": "ביקורת על החזקה במשמורת",
+   "metric": "other",
+   "value": 1457,
+   "unit": "",
+   "year": "2023",
+   "src": "hamakom",
+   "page": null,
+   "quote": "בבית הדין למשמורת התקיימו במהלך שנת 2023 כ-1,457 דיונים"
+  },
+  {
+   "label": "דיונים בבית הדין לביקורת משמורת",
+   "service": "ביקורת על החזקה במשמורת",
+   "metric": "other",
+   "value": 2127,
+   "unit": "",
+   "year": "2024",
+   "src": "hamakom",
+   "page": null,
+   "quote": "בשנת 2024 המספר עלה ב-40 אחוז ל-2,127 דיונים"
+  }
+ ],
+ "changes": [
+  {
+   "when": "2025-08",
+   "text": "משרד המשפטים פרסם דוח על פעילות בתי הדין בשנים 2022 עד 2024.",
+   "src": "hamakom"
+  }
+ ],
+ "links": [
+  {
+   "label": "על בתי הדין לעררים",
+   "url": "https://www.gov.il/he/pages/about-appeals-tribunal"
+  },
+  {
+   "label": "החלטות בית הדין לעררים",
+   "url": "https://data.gov.il/he/datasets/ministry_of_justice/ararim"
+  },
+  {
+   "label": "החלטות בית הדין לביקורת משמורת",
+   "url": "https://data.gov.il/he/datasets/ministry_of_justice/mishmoret"
+  }
+ ],
+ "sources": {
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025 לפי חוק חופש המידע",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "foi_visas": {
+   "title": "תשובה לבקשת חופש מידע 2015-25-0573: עררים של בני זוג זרים",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/justice0573/he/repository-of-answers_ministry-of-justice_answer%202015-25-0573.pdf",
+   "year": "2025"
+  },
+  "hamakom": {
+   "title": "כתבה על הדוח התלת-שנתי של בתי הדין לאוכלוסין והגירה, 2022-2024",
+   "publisher": "המקום הכי חם בגיהנום",
+   "url": "https://www.ha-makom.co.il/1060622-2/",
+   "year": "2025"
+  }
+ },
+ "notes": "הדוח התלת-שנתי הרשמי 2022-2024 קיים, אבל הקובץ לא נמצא להורדה. המספרים הכלליים באים מכתבה שמצטטת אותו, ולכן אין מספר עמוד. כדאי להחליף אותם כשהקובץ יימצא. נתוני בני הזוג באים מתשובה רשמית לבקשת חופש מידע מנובמבר 2025, והם חלק מכלל העררים ולכן אין לחבר אותם אליו."
+}

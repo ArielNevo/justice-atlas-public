@@ -1,0 +1,55 @@
+{
+ "id": "mabatan",
+ "mission": "האגף בודק תלונות על התנהגות לא ראויה של אנשי שירות הביטחון הכללי בזמן חקירה. בסוף הבדיקה הוא ממליץ מה צריך לעשות.",
+ "law": null,
+ "services": [
+  {
+   "name": "תלונה על חקירה של שב\"כ",
+   "text": "אפשר להגיש תלונה בטופס מקוון בעברית, בערבית או באנגלית.",
+   "src": "moj2025"
+  },
+  {
+   "name": "בירור התלונה",
+   "text": "האגף בודק מסמכים ומדבר לפי הצורך עם המתלונן ועם החוקרים, ואז ממליץ מה לעשות.",
+   "src": "cat6"
+  },
+  {
+   "name": "פיקוח על חקירות ביטחון",
+   "text": "האגף אחראי למערך שמפקח על חקירות ביטחון, שהוקם בעקבות דוח ועדת טירקל.",
+   "src": "moj2025"
+  }
+ ],
+ "figures": [],
+ "changes": [
+  {
+   "when": "2025",
+   "text": "האגף עבר למשרדים קבועים חדשים בירושלים.",
+   "src": "moj2025"
+  }
+ ],
+ "links": [
+  {
+   "label": "הגשת תלונה על חקירה של שב\"כ",
+   "url": "https://www.gov.il/he/service/filing_a_complaint_against_isa"
+  },
+  {
+   "label": "עמוד האגף באתר הממשלה, באנגלית",
+   "url": "https://www.gov.il/en/departments/units/complaints_of_interrogees"
+  }
+ ],
+ "sources": {
+  "moj2025": {
+   "title": "דין וחשבון שנתי 2025 לפי חוק חופש המידע",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf",
+   "year": "2025"
+  },
+  "cat6": {
+   "title": "הדוח התקופתי השישי של ישראל לוועדת האו\"ם נגד עינויים",
+   "publisher": "משרד המשפטים",
+   "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/hr-5/he/HumanRightsConvention_cat_6th-Periodic-Report-2020.pdf",
+   "year": "2020"
+  }
+ },
+ "notes": "לא נמצאו נתונים רשמיים עדכניים על מספר התלונות או תוצאותיהן. דוח המדינה לאו\"ם משנת 2020 מפנה לנספח עם נתונים, והנספח לא נמצא. ארגונים ועיתונות מפרסמים מספרים שונים זה מזה, ולכן הם לא הובאו. בדוח המשרד לא מופיע חוק שמכוחו האגף פועל."
+}
