@@ -256,7 +256,7 @@ export interface OrgNode {
   id: string;
   name: string;
   full: string;
-  kind: 'root' | 'branch' | 'cluster' | 'unit' | 'unit-like' | 'sub' | 'service' | 'external';
+  kind: 'root' | 'branch' | 'cluster' | 'unit' | 'unit-like' | 'role' | 'sub' | 'service' | 'external';
   unit: string | null;
   note?: string | null;
   /** יחידה עצמאית באחריות השר, שאינה כפופה למנהל הכללי */
@@ -289,6 +289,8 @@ export interface Manager {
   source?: string | null;
   /** תפקיד בתוך היחידה, מתחת לראש היחידה */
   level?: 'deputy' | 'district';
+  /** כתיבים נוספים של השם, לחיפוש בלבד */
+  aka?: string[];
   /** סיים/ה את התפקיד */
   former?: boolean;
 }

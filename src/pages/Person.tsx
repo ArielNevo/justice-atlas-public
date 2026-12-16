@@ -37,7 +37,9 @@ export default function Person() {
   const isCdo = m.orgId === 'cdo';
   const rights = isCdo ? [] : u?.story?.rights ?? [];
   const h = !isCdo ? u?.highlight : null;
-  const guard = isCdo ? 'שומר שהמשרד יקבל החלטות על בסיס נתונים, וישתמש בבינה מלאכותית באחריות ולטובת האזרח.' : u?.story?.guard;
+  // תפקיד בלי יחידה באטלס (המשנה למנכ״ל): ההסבר בא ממפת המבנה
+  const post = !u ? idx.atlas.story.org.children.flatMap((b) => b.children).find((c) => c.id === m.orgId) : null;
+  const guard = isCdo ? 'שומר שהמשרד יקבל החלטות על בסיס נתונים, וישתמש בבינה מלאכותית באחריות ולטובת האזרח.' : u?.story?.guard ?? post?.note;
 
   return (
     <div className="wrap page person-page">
@@ -47,7 +49,7 @@ export default function Person() {
           {m.portrait ? (
             <MediaImg path={m.portrait} alt={`דיוקן מצויר של ${m.name}`} />
           ) : (
-            <span className="pp-emblem">{u ? <UnitEmblem unit={u} size={120} /> : <EmblemMark glyph="spark" color="#8C6BB1" size={120} />}</span>
+            <span className="pp-emblem">{u ? <UnitEmblem unit={u} size={120} /> : <EmblemMark glyph={isCdo ? 'spark' : 'landmark'} color="#8C6BB1" size={120} />}</span>
           )}
           {m.portrait && <span className="pp-ai">איור שנוצר בבינה מלאכותית</span>}
         </div>
@@ -84,13 +86,13 @@ export default function Person() {
       </div>
 
       <Layered
-        label2="להעמיק: תחומי האחריות"
+        label2={post ? 'להעמיק: תפקיד ורקע' : 'להעמיק: תחומי האחריות'}
         label3="לחקור: מקורות"
         level2={
           <div className="grid g2">
             <div className="card pad-l">
-              <h3>{m.level ? 'תחומי האחריות של היחידה' : 'תחומי האחריות'}</h3>
-              {isCdo ? (
+              <h3>{post ? 'תפקיד ורקע' : m.level ? 'תחומי האחריות של היחידה' : 'תחומי האחריות'}</h3>
+              {isCdo || (!u && m.note) ? (
                 <p>{m.note}</p>
               ) : u ? (
                 <>
@@ -109,7 +111,7 @@ export default function Person() {
                 <p className="muted">לא נמצא שיוך ליחידה.</p>
               )}
             </div>
-            <div className="card pad-l">
+            {u && <div className="card pad-l">
               <h3>היחידה במספר אחד</h3>
               {h ? (
                 <>
@@ -132,7 +134,7 @@ export default function Person() {
                   </div>
                 </>
               )}
-            </div>
+            </div>}
           </div>
         }
         level3={

@@ -246,7 +246,7 @@ const managers = [
       status: m.status, verify: !!m.verify, hidden,
       portrait: !hidden && PORTRAITS.has(k) ? `people/${k}.webp` : null,
       photoCredit: hidden ? null : m.photoCredit ?? null, photoSource: hidden ? null : m.photoSource ?? null, source: hidden ? null : m.source ?? null,
-      ...(m.level && { level: m.level }), ...(m.orgId && { orgId: m.orgId }), ...(m.former && { former: true, note: m.note }),
+      ...(m.level && { level: m.level }), ...(m.orgId && { orgId: m.orgId }), ...(m.aka && { aka: m.aka }), ...(m.former && { former: true }), ...(m.note && { note: m.note }),
     };
   }),
   ...ST.EXTRA_MANAGERS.map((m) => ({ ...m, since: null, verify: false, hidden: false, portrait: PORTRAITS.has(String(m.n)) ? `people/${m.n}.webp` : null, photoCredit: 'על בסיס צילום של ד"ר אריאל נבו' })),
@@ -276,10 +276,12 @@ const peopleGroups = ST.PEOPLE_GROUPS.map((g) => ({
   parts: g.parts.map((p) => {
     const node = p.cluster ? orgNode(p.cluster) : null;
     if (p.cluster && !node) throw new Error(`קבוצת אנשים: אשכול לא מוכר ${p.cluster}`);
-    const kids = node ? node.children.slice() : [];
-    if (p.swap) {
-      const [i, j] = p.swap.map((id) => kids.findIndex((c) => c.unit === id));
-      [kids[i], kids[j]] = [kids[j], kids[i]];
+    let kids = node ? node.children.slice() : [];
+    if (p.first) {
+      // מי שמוצגים ראשונים, לפי הסדר: יחידה מהאשכול, או תפקיד שנמצא במקום אחר במבנה
+      const top = p.first.map((id) => kids.find((c) => c.unit === id) || orgNode(id));
+      if (top.some((c) => !c)) throw new Error(`קבוצת אנשים: ראשונים לא מוכרים ${p.first}`);
+      kids = [...top, ...kids.filter((c) => !top.includes(c))];
     }
     const people = node
       ? kids.flatMap((c) => managers.filter((m) => (c.unit ? m.unit === c.unit : m.orgId === c.id)))

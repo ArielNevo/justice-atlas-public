@@ -15,6 +15,7 @@ import { Icon } from '../components/ui';
 function PersonCard({ m, featured }: { m: Manager; featured?: boolean }) {
   const idx = useAtlas();
   const u = m.unit ? idx.unit.get(m.unit) : null;
+  const glyph = m.orgId === 'cdo' ? 'spark' : 'landmark'; // מי שאין לו יחידה באטלס
   const right = u?.story?.rights[0] ?? 'enablers';
   const color = idx.right.get(right)?.color ?? '#64788A';
   const to = m.hidden ? (u ? `/unit/${u.id}` : '/people') : `/person/${m.n}`;
@@ -27,11 +28,11 @@ function PersonCard({ m, featured }: { m: Manager; featured?: boolean }) {
           <div className="person-ph">
             <Art name="scenes/courtyard-wide" alt="" />
             <span className="person-ph-emblem">
-              {u ? <UnitEmblem unit={u} size={78} /> : <EmblemMark glyph="spark" color="#8C6BB1" size={78} />}
+              {u ? <UnitEmblem unit={u} size={78} /> : <EmblemMark glyph={glyph} color={m.orgId === 'cdo' ? '#8C6BB1' : color} size={78} />}
             </span>
           </div>
         )}
-        <span className="person-emblem">{u ? <UnitEmblem unit={u} size={40} /> : <EmblemMark glyph="spark" color="#8C6BB1" accent="#2E9C95" size={40} />}</span>
+        <span className="person-emblem">{u ? <UnitEmblem unit={u} size={40} /> : <EmblemMark glyph={glyph} color={m.orgId === 'cdo' ? '#8C6BB1' : color} accent={m.orgId === 'cdo' ? '#2E9C95' : undefined} size={40} />}</span>
       </div>
       <div className="person-body">
         <div className="person-unit">{m.level === 'district' ? m.unitName : u?.short ?? m.unitName}</div>
@@ -73,7 +74,7 @@ export default function People() {
       if (m === ariel) return false; // מופיע בסוף העמוד, כמי שהכין את האתר
       const u = m.unit ? idx.unit.get(m.unit) : null;
       if (r && !u?.story?.rights.includes(r)) return false;
-      return !nq || norm(`${m.name ?? ''} ${m.role ?? ''} ${m.unitName} ${u?.name ?? ''}`).includes(nq);
+      return !nq || norm(`${m.name ?? ''} ${(m.aka ?? []).join(' ')} ${m.role ?? ''} ${m.unitName} ${u?.name ?? ''}`).includes(nq);
     };
     return peopleGroups
       .map((g) => ({ ...g, parts: g.parts.map((p) => ({ ...p, list: p.people.map((n) => byN.get(n)!).filter(fits) })).filter((p) => p.list.length) }))

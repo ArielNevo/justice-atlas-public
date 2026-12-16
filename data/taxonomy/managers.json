@@ -346,7 +346,7 @@
   "sinceKind": "לפי פרופיל מקצועי עצמי",
   "term": "לא אותרה תקופה קצובה",
   "status": "לפי פרוטוקול של ועדה בכנסת מ-30.7.2024",
-  "photoCredit": null,
+  "photoCredit": "תמונה שנמסרה לעורכי האטלס",
   "photoSource": null,
   "source": "https://fs.knesset.gov.il/25/Committees/25_ptv_4766558.doc"
  },
@@ -851,5 +851,24 @@
   "photoSource": "https://www.walla.co.il/news/politics/3849836",
   "source": "https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs",
   "level": "deputy"
+ },
+ {
+  "n": 65,
+  "name": "עו״ד יוני קרואני",
+  "aka": [
+   "קראווני",
+   "קרוואני"
+  ],
+  "role": "המשנה למנכ״ל משרד המשפטים",
+  "unitName": "הנהלת המשרד",
+  "orgId": "deputy-dg",
+  "since": null,
+  "sinceKind": "לא אותר מועד",
+  "term": "לא אותרה תקופה קצובה",
+  "status": "מקור רשמי",
+  "photoCredit": "תמונה שנמסרה לעורכי האטלס",
+  "photoSource": null,
+  "source": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2025-annual-report/he/2025-annual-report.pdf#page=111 ; רקע מקצועי: https://www.gov.il/he/pages/yonni-karavani",
+  "note": "לפי הדוח השנתי של המשרד לשנת 2025, עו״ד קרואני הוא גם יו״ר ועדת הרישוי לפי חוק הנוטריונים. קודם לכן היה רשם המקרקעין בבאר שבע, ולפני כן פרקליט בפרקליטות מחוז תל אביב (אזרחי)."
  }
 ]

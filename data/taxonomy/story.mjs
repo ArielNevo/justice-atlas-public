@@ -119,6 +119,8 @@ export const ORG = {
     { id: 'dg', name: 'המנהל הכללי', kind: 'branch',
       note: 'אחראי על כל יחידות המשרד, כולל ייעוץ וחקיקה ופרקליטות המדינה.',
       children: [
+        { id: 'deputy-dg', name: 'המשנה למנהל הכללי', kind: 'role', glyph: 'landmark', rights: ['enablers'],
+          note: 'תפקיד בהנהלת המשרד, ישירות מתחת למנהל הכללי (לפי תרשים המבנה בדוח השנתי).' },
         { id: 'ag', name: 'ייעוץ, חקיקה ופרקליטות', kind: 'cluster',
           note: 'חלק מהמשרד, באחריות המנהל הכללי. מבחינה מקצועית בראש המערך עומדת היועצת המשפטית לממשלה.',
           children: [
@@ -186,7 +188,7 @@ export const MANAGER_UNIT = {
 
 /** סדר ההצגה בעמוד האנשים: קבוצות לפי סוג היחידה. כל חלק מפנה לאשכול במבנה הארגוני או ליחידה. */
 export const PEOPLE_GROUPS = [
-  { id: 'staff', name: 'המטה', lead: 'הסמנכ״לים וראשי האגפים שמנהלים את המשרד עצמו: אסטרטגיה, כספים, הון אנושי, רכש, דוברות וטכנולוגיה.', parts: [{ cluster: 'c-staff', swap: ['strategy', 'procurement'] }] },
+  { id: 'staff', name: 'המטה', lead: 'המשנה למנכ״ל, הסמנכ״לים וראשי האגפים שמנהלים את המשרד עצמו: אסטרטגיה, כספים, הון אנושי, רכש, דוברות וטכנולוגיה.', parts: [{ cluster: 'c-staff', first: ['deputy-dg', 'strategy', 'hr-division', 'legal-advisor', 'procurement'] }] },
   { id: 'counsel', name: 'ייעוץ וחקיקה', lead: 'המשנים ליועצת המשפטית לממשלה, לפי תחומי המשפט שבאחריותם.', parts: [{ unit: 'legislation' }] },
   { id: 'prosecution', name: 'פרקליטות המדינה', lead: 'פרקליט המדינה, המשנים שלו ופרקליטי המחוז.', parts: [
     { unit: 'state-attorney', level: 'head', name: 'פרקליט המדינה והמשנים' },

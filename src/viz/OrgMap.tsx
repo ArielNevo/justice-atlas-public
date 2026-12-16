@@ -18,13 +18,13 @@ type N = HierarchyCircularNode<OrgNode>;
 const INDEPENDENT_COLOR = '#64788A';
 
 const KIND_LABEL: Record<string, string> = {
-  root: 'בראש המשרד', branch: 'הנהלת המשרד', cluster: 'אשכול', unit: 'יחידה', 'unit-like': 'יחידה', sub: 'תת־יחידה', service: 'שירות', external: 'יחידה עצמאית',
+  root: 'בראש המשרד', branch: 'הנהלת המשרד', cluster: 'אשכול', unit: 'יחידה', 'unit-like': 'יחידה', role: 'תפקיד', sub: 'תת־יחידה', service: 'שירות', external: 'יחידה עצמאית',
 };
 
 function weightOf(n: OrgNode): number {
   // גודל לפי מה שיש בתוך הצומת: יחידה עם יותר שירותים או תתי־יחידות מקבלת יותר מקום
   if (n.kind === 'unit') return 10 + n.children.length * 3;
-  if (n.kind === 'unit-like' || n.kind === 'external') return 14;
+  if (n.kind === 'unit-like' || n.kind === 'role' || n.kind === 'external') return 14;
   return 6;
 }
 
@@ -48,7 +48,7 @@ export default function OrgMap({ height = 640, initial }: { height?: number; ini
     // משקל: כל יחידה לפי מספר השירותים ותתי־היחידות שלה; העלים שמתחתיה (תתי־יחידות ושירותים) מתחלקים במשקל שלה
     const leafValue = new Map<string, number>();
     h.each((n) => {
-      if (n.data.kind !== 'unit' && n.data.kind !== 'unit-like' && n.data.kind !== 'external') return;
+      if (n.data.kind !== 'unit' && n.data.kind !== 'unit-like' && n.data.kind !== 'role' && n.data.kind !== 'external') return;
       const leaves = n.leaves();
       const w = weightOf(n.data);
       leaves.forEach((l) => leafValue.set(l.data.id, w / leaves.length));
@@ -67,7 +67,7 @@ export default function OrgMap({ height = 640, initial }: { height?: number; ini
   const clusters = useMemo(() => root.children?.find((b) => b.data.id === 'dg')?.children ?? [], [root]);
 
   const branchColor = useMemo(() => {
-    const pal = ['#2459A6', '#2E9C95', '#E88D54', '#8C6BB1', '#C0504D', '#B8860B', '#4F7F3A', '#3F7C9C'];
+    const pal = ['#2459A6', '#2E9C95', '#E88D54', '#8C6BB1', '#C0504D', '#B8860B', '#4F7F3A', '#3F7C9C', '#7A5C3E'];
     const m = new Map<string, string>();
     root.children?.forEach((b) => b.data.independent && b.each((d) => m.set(d.data.id, INDEPENDENT_COLOR)));
     clusters.forEach((b, i) => b.each((d) => m.set(d.data.id, pal[i % pal.length])));
@@ -117,7 +117,7 @@ export default function OrgMap({ height = 640, initial }: { height?: number; ini
   const path = selected.ancestors().reverse();
   const hoverNode = hover ? byId.get(hover) : null;
   const unit = selected.data.unit ? idx.unit.get(selected.data.unit) : null;
-  const manager = selected.data.kind === 'unit' && unit ? idx.managerByUnit.get(unit.id) : selected.data.id === 'cdo' ? idx.atlas.story.managers.find((m) => m.orgId === 'cdo') : null;
+  const manager = selected.data.kind === 'unit' && unit ? idx.managerByUnit.get(unit.id) : selected.data.kind === 'unit-like' || selected.data.kind === 'role' ? idx.atlas.story.managers.find((m) => m.orgId === selected.data.id) : null;
 
   const team = selected.data.kind === 'unit' && unit
     ? (idx.teamByUnit.get(unit.id) ?? []).filter((m) => m.level === 'deputy')
@@ -199,7 +199,7 @@ export default function OrgMap({ height = 640, initial }: { height?: number; ini
                   const onScreen = n.r * k;
                   const kind = n.data.kind;
                   // מסמלים יחידות בלוגו כשיש מקום
-                  if ((kind === 'unit' || kind === 'unit-like') && onScreen > 22 && onScreen < (n.children ? 58 : 900)) {
+                  if ((kind === 'unit' || kind === 'unit-like' || kind === 'role') && onScreen > 22 && onScreen < (n.children ? 58 : 900)) {
                     const s = Math.min(onScreen * 0.55, 46) / k;
                     const glyph = n.data.glyph ?? 'spark';
                     const col = colorOf(n);
@@ -282,7 +282,7 @@ export default function OrgMap({ height = 640, initial }: { height?: number; ini
         <aside className="orgmap-panel card">
           <div className="tiny muted">{selected.data.independent ? 'יחידה עצמאית' : KIND_LABEL[selected.data.kind]}</div>
           <div className="row gap-s" style={{ alignItems: 'center', marginTop: 4 }}>
-            {(selected.data.kind === 'unit' || selected.data.kind === 'unit-like') && (
+            {(selected.data.kind === 'unit' || selected.data.kind === 'unit-like' || selected.data.kind === 'role') && (
               <EmblemMark glyph={selected.data.glyph ?? 'spark'} color={idx.right.get(selected.data.rights[0])?.color ?? '#64788A'} accent={idx.right.get(selected.data.rights[1] ?? '')?.color} size={52} />
             )}
             <h3 style={{ margin: 0 }}>{selected.data.full}</h3>
