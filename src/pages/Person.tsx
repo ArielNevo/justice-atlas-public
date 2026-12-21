@@ -7,6 +7,7 @@ import { useAtlas } from '../lib/data';
 import { big, isSelection, pct0 } from '../lib/hebrew';
 import { useDocTitle } from '../lib/hooks';
 import { SourceRef } from '../components/SourceRef';
+import type { Manager } from '../lib/types';
 import NotFound from './NotFound';
 
 /** מקור המינוי נשמר כטקסט; כתובות בתוכו הופכות לקישורים */
@@ -26,6 +27,39 @@ function Linkify({ text }: { text: string }) {
   );
 }
 
+/** אגף בתוך יחידה: מה הוא עושה והמספרים שפורסמו עליו */
+function Office({ m }: { m: Manager }) {
+  const o = m.office!;
+  const src = m.source ? (
+    <p className="tiny muted" style={{ marginTop: 14 }}>
+      המקור: <a href={m.source} target="_blank" rel="noreferrer">{o.sourceLabel}</a>. {o.sourceNote}
+    </p>
+  ) : null;
+  return (
+    <div className="grid g2">
+      <div className="card pad-l">
+        <h3>מה האגף עושה</h3>
+        <p>{o.text}</p>
+        <ul className="small">
+          {o.points.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+      </div>
+      <div className="card pad-l">
+        <h3>האגף במספרים</h3>
+        {o.figures.map((f) => (
+          <p key={f.label} className="pp-num">
+            <b>{f.value}</b>
+            <span>{f.label}</span>
+          </p>
+        ))}
+        {src}
+      </div>
+    </div>
+  );
+}
+
 /** דף אדם: מי מוביל, מה הוא שומר, ולאן ממשיכים. דלת שנייה לאותו דף יחידה. */
 export default function Person() {
   const { n = '' } = useParams();
@@ -39,7 +73,7 @@ export default function Person() {
   const h = !isCdo ? u?.highlight : null;
   // תפקיד בלי יחידה באטלס (המשנה למנכ״ל): ההסבר בא ממפת המבנה
   const post = !u ? idx.atlas.story.org.children.flatMap((b) => b.children).find((c) => c.id === m.orgId) : null;
-  const guard = isCdo ? 'שומר שהמשרד יקבל החלטות על בסיס נתונים, וישתמש בבינה מלאכותית באחריות ולטובת האזרח.' : u?.story?.guard ?? post?.note;
+  const guard = isCdo ? 'שומר שהמשרד יקבל החלטות על בסיס נתונים, וישתמש בבינה מלאכותית באחריות ולטובת האזרח.' : m.office?.lead ?? u?.story?.guard ?? post?.note;
 
   return (
     <div className="wrap page person-page">
@@ -54,7 +88,7 @@ export default function Person() {
           {m.portrait && <span className="pp-ai">איור שנוצר בבינה מלאכותית</span>}
         </div>
         <div className="pp-text">
-          <div className="kicker">{isCdo ? 'יחידת ה-CDO: נתונים ובינה מלאכותית' : m.level === 'district' ? m.unitName : u?.short ?? m.unitName}</div>
+          <div className="kicker">{isCdo ? 'יחידת ה-CDO: נתונים ובינה מלאכותית' : m.level === 'district' || m.office ? m.unitName : u?.short ?? m.unitName}</div>
           <h1>{m.name}</h1>
           <p className="person-role">
             {m.role} {m.former && <span className="tag warn">פרש לאחרונה</span>}
@@ -88,7 +122,7 @@ export default function Person() {
       <Layered
         label2={post ? 'להעמיק: תפקיד ורקע' : 'להעמיק: תחומי האחריות'}
         label3="לחקור: מקורות"
-        level2={
+        level2={m.office ? <Office m={m} /> : (
           <div className="grid g2">
             <div className="card pad-l">
               <h3>{post ? 'תפקיד ורקע' : m.level ? 'תחומי האחריות של היחידה' : 'תחומי האחריות'}</h3>
@@ -136,7 +170,7 @@ export default function Person() {
               )}
             </div>}
           </div>
-        }
+        )}
         level3={
           <div className="card pad-l small">
             <dl className="kv">

@@ -182,6 +182,8 @@ export const MANAGER_UNIT = {
   45: 'state-attorney', 46: 'state-attorney', 47: 'state-attorney', 48: 'state-attorney', 49: 'state-attorney', 50: 'state-attorney',
   51: 'state-attorney', 52: 'state-attorney', 53: 'state-attorney', 54: 'state-attorney', 55: 'state-attorney', 56: 'state-attorney',
   57: 'state-attorney', 58: 'state-attorney', 59: 'state-attorney', 60: 'state-attorney',
+  // מנהלי אגפים בתוך יחידה
+  66: 'procurement',
   // המשנים ליועצת המשפטית לממשלה
   61: 'legislation', 62: 'legislation', 63: 'legislation', 64: 'legislation',
 };

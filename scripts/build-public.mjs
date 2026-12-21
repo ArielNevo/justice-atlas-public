@@ -246,7 +246,7 @@ const managers = [
       status: m.status, verify: !!m.verify, hidden,
       portrait: !hidden && PORTRAITS.has(k) ? `people/${k}.webp` : null,
       photoCredit: hidden ? null : m.photoCredit ?? null, photoSource: hidden ? null : m.photoSource ?? null, source: hidden ? null : m.source ?? null,
-      ...(m.level && { level: m.level }), ...(m.orgId && { orgId: m.orgId }), ...(m.aka && { aka: m.aka }), ...(m.former && { former: true }), ...(m.note && { note: m.note }),
+      ...(m.level && { level: m.level }), ...(m.orgId && { orgId: m.orgId }), ...(m.aka && { aka: m.aka }), ...(m.office && { office: m.office }), ...(m.former && { former: true }), ...(m.note && { note: m.note }),
     };
   }),
   ...ST.EXTRA_MANAGERS.map((m) => ({ ...m, since: null, verify: false, hidden: false, portrait: PORTRAITS.has(String(m.n)) ? `people/${m.n}.webp` : null, photoCredit: 'על בסיס צילום של ד"ר אריאל נבו' })),

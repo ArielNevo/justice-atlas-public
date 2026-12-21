@@ -289,6 +289,8 @@ export interface Manager {
   source?: string | null;
   /** תפקיד בתוך היחידה, מתחת לראש היחידה */
   level?: 'deputy' | 'district';
+  /** תיאור האגף שהאדם מנהל בתוך היחידה: ניסוח ומספרים מעמוד רשמי */
+  office?: { lead: string; text: string; points: string[]; figures: { value: string; label: string }[]; sourceLabel: string; sourceNote: string };
   /** כתיבים נוספים של השם, לחיפוש בלבד */
   aka?: string[];
   /** סיים/ה את התפקיד */

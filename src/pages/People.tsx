@@ -35,7 +35,7 @@ function PersonCard({ m, featured }: { m: Manager; featured?: boolean }) {
         <span className="person-emblem">{u ? <UnitEmblem unit={u} size={40} /> : <EmblemMark glyph={glyph} color={m.orgId === 'cdo' ? '#8C6BB1' : color} accent={m.orgId === 'cdo' ? '#2E9C95' : undefined} size={40} />}</span>
       </div>
       <div className="person-body">
-        <div className="person-unit">{m.level === 'district' ? m.unitName : u?.short ?? m.unitName}</div>
+        <div className="person-unit">{m.level === 'district' || m.office ? m.unitName : u?.short ?? m.unitName}</div>
         {m.hidden ? (
           <>
             <h3 className="muted">המינוי טעון אימות</h3>
@@ -51,6 +51,7 @@ function PersonCard({ m, featured }: { m: Manager; featured?: boolean }) {
           {m.since && <span>{isSelection(m) ? 'מועד הבחירה:' : 'מאז'} {m.since}</span>}
           {m.former && <span className="tag warn">פרש לאחרונה</span>}
           {m.verify && !m.hidden && <span className="tag warn">טעון אימות</span>}
+          {m.office && <span className="person-guard">{m.office.lead}</span>}
           {u?.story && !m.level && <span className="person-guard">{u.story.guard}</span>}
         </div>
       </div>
